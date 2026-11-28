@@ -13,6 +13,14 @@ Stock-specific news analysis
 
 Interactive Streamlit dashboard
 
+Different files
+
+
+
+This project is distributed among many parts as each part is different part of project which is act as seperate function in agent.
+
+
+
 Technologies Used
 
 Python
@@ -21,10 +29,11 @@ NumPy and Pandas
 
 Matplotlib
 
-XGBoost / Scikit-learn
+Scikit-learn
 
-Streamlit
+
 
 Gemini API
 
 yfinance
+
