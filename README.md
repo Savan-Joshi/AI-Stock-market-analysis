@@ -19,7 +19,7 @@ Different files
 
 This project is distributed among many parts as each part is different part of project which is act as seperate function in agent.
 
-
+Today add file for which calculate the return for the given stock data.
 
 Technologies Used
 
