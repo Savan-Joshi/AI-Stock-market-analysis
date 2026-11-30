@@ -21,6 +21,8 @@ This project is distributed among many parts as each part is different part of p
 
 Today add file for which calculate the return for the given stock data.
 
+Add Other files for the AI agent in Git hub.
+
 Technologies Used
 
 Python
